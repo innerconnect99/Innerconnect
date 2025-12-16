@@ -1,0 +1,14 @@
+innerconnect/
+├── package.json        ← REQUIRED
+├── package-lock.json   (or pnpm-lock.yaml / yarn.lock)
+├── vite.config.js
+├── index.html
+├── src/
+│   ├── main.jsx
+│   ├── App.jsx
+│   ├── components/
+│   ├── hooks/
+│   ├── lib/
+│   └── styles/
+├── public/             (optional)
+└── netlify.toml        (optional for now)
